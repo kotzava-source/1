@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КОТ 3D ART — Мини-картины из твоих фото на 3D-принтере</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .heading { font-family: 'Playfair Display', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1015/2000/1200') center/cover;
+        }
+        .gallery-img {
+            transition: all 0.3s ease;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full bg-zinc-950/90 backdrop-blur-md z-50 border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-2xl">🐱</div>
+                <span class="text-2xl font-bold tracking-tight heading">КОТ 3D ART</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#how" class="hover:text-orange-400 transition">Как это работает</a>
+                <a href="#gallery" class="hover:text-orange-400 transition">Галерея</a>
+                <a href="#prices" class="hover:text-orange-400 transition">Цены</a>
+                <a href="#contact" class="hover:text-orange-400 transition">Заказать</a>
+            </div>
+            <a href="#contact" 
+               class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-2xl font-medium transition text-sm">
+                Заказать сейчас
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg h-screen flex items-center pt-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-7xl font-bold heading leading-tight mb-6">
+                Мини-картины<br>из твоих фото
+            </h1>
+            <p class="text-2xl text-zinc-300 mb-10 max-w-2xl mx-auto">
+                Превращаю любимые фотографии в объёмные 3D-миниатюры на высокоточном принтере
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" 
+                   class="bg-white text-black px-10 py-5 rounded-3xl font-semibold text-lg hover:bg-orange-400 hover:text-white transition text-center">
+                    Заказать свою картину
+                </a>
+                <a href="https://instagram.com/kot3dart" target="_blank"
+                   class="border border-white/50 hover:border-white px-10 py-5 rounded-3xl font-medium text-lg flex items-center justify-center gap-3 transition">
+                    <i class="fab fa-instagram"></i> Смотреть работы
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-zinc-400">Более 100 довольных клиентов • Быстрая доставка по России</p>
+        </div>
+    </section>
+
+    <!-- TRUST -->
+    <div class="py-8 bg-zinc-900 border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-wrap justify-center items-center gap-x-12 gap-y-6 text-zinc-400 text-sm">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>Индивидуальный подход</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>Высокое качество печати</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fas fa-check text-emerald-400"></i>
+                <span>Экологичные материалы</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="py-24 bg-zinc-950">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl heading font-bold text-center mb-16">Как это работает</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl mb-6">📸</div>
+                    <h3 class="font-semibold mb-2">1. Присылаешь фото</h3>
+                    <p class="text-zinc-400">Хорошее качество, лицо крупно или любимый момент</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl mb-6">🎨</div>
+                    <h3 class="font-semibold mb-2">2. Я обрабатываю</h3>
+                    <p class="text-zinc-400">Создаю 3D-модель и подготавливаю к печати</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl mb-6">🖨️</div>
+                    <h3 class="font-semibold mb-2">3. Печатаю</h3>
+                    <p class="text-zinc-400">На профессиональном 3D-принтере</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-orange-500/10 rounded-2xl flex items-center justify-center text-3xl mb-6">📦</div>
+                    <h3 class="font-semibold mb-2">4. Отправляю</h3>
+                    <p class="text-zinc-400">С заботливой упаковкой</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl heading font-bold text-center mb-6">Примеры работ</h2>
+            <p class="text-center text-zinc-400 mb-12">Подписывайся @kot3dart</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Замени на свои реальные фото -->
+                <img src="https://picsum.photos/id/1015/600/800" alt="Работа 1" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+                <img src="https://picsum.photos/id/1027/600/800" alt="Работа 2" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+                <img src="https://picsum.photos/id/106/600/800" alt="Работа 3" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+                <img src="https://picsum.photos/id/133/600/800" alt="Работа 4" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+                <img src="https://picsum.photos/id/201/600/800" alt="Работа 5" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+                <img src="https://picsum.photos/id/251/600/800" alt="Работа 6" class="gallery-img w-full aspect-[3/4] object-cover rounded-3xl">
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://instagram.com/kot3dart" target="_blank" 
+                   class="inline-flex items-center gap-3 text-orange-400 hover:text-orange-300 text-lg font-medium">
+                    <i class="fab fa-instagram text-2xl"></i>
+                    Больше работ в Instagram →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICES -->
+    <section id="prices" class="py-24 bg-zinc-950">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl heading font-bold text-center mb-16">Цены</h2>
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="bg-zinc-900 border border-zinc-700 rounded-3xl p-8 text-center">
+                    <h3 class="text-2xl font-semibold mb-2">Маленькая</h3>
+                    <div class="text-5xl font-bold text-orange-400 mb-6">от 2 900 ₽</div>
+                    <ul class="space-y-3 text-left text-sm">
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Высота ~8-10 см</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Простая детализация</li>
+                    </ul>
+                </div>
+                <div class="bg-orange-500 text-black rounded-3xl p-8 text-center relative scale-105 shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-black text-white text-xs px-6 py-1 rounded-full">ПОПУЛЯРНЫЙ</div>
+                    <h3 class="text-2xl font-semibold mb-2">Средняя</h3>
+                    <div class="text-5xl font-bold mb-6">от 4 900 ₽</div>
+                    <ul class="space-y-3 text-left text-sm">
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Высота ~12-15 см</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Хорошая детализация</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Цветная печать</li>
+                    </ul>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-700 rounded-3xl p-8 text-center">
+                    <h3 class="text-2xl font-semibold mb-2">Большая + подарок</h3>
+                    <div class="text-5xl font-bold text-orange-400 mb-6">от 7 900 ₽</div>
+                    <ul class="space-y-3 text-left text-sm">
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Высота ~18+ см</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-400 mt-1">✓</span> Максимальная детализация</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM -->
+    <section id="contact" class="py-24 bg-zinc-900">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-5xl heading font-bold text-center mb-4">Закажи свою мини-картину</h2>
+            <p class="text-center text-zinc-400 mb-12">Пришли фото и я свяжусь с тобой в течение дня</p>
+            
+            <form id="orderForm" class="space-y-6 bg-zinc-950 border border-zinc-800 rounded-3xl p-10">
+                <div>
+                    <label class="block text-sm mb-2">Имя</label>
+                    <input type="text" id="name" required
+                           class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500 transition">
+                </div>
+                
+                <div>
+                    <label class="block text-sm mb-2">Телефон или Telegram</label>
+                    <input type="tel" id="contact" required placeholder="+7 (___) ___-__-__"
+                           class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-6 py-4 focus:outline-none focus:border-orange-500 transition">
+                </div>
+                
+                <div>
+                    <label class="block text-sm mb-2">Ссылка на фото или описание</label>
+                    <textarea id="photo" rows="4" placeholder="Вставь ссылку на фото или опиши пожелания"
+                              class="w-full bg-zinc-900 border border-zinc-700 rounded-3xl px-6 py-4 focus:outline-none focus:border-orange-500 transition"></textarea>
+                </div>
+                
+                <button type="submit"
+                        class="w-full bg-orange-500 hover:bg-orange-600 py-6 rounded-3xl text-xl font-semibold transition">
+                    Отправить заявку
+                </button>
+                
+                <p class="text-center text-xs text-zinc-500">Мы свяжемся с тобой в течение 24 часов</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="flex justify-center gap-3 mb-6">
+                <div class="w-12 h-12 bg-orange-500 rounded-2xl flex items-center justify-center text-4xl">🐱</div>
+            </div>
+            <p class="text-zinc-400">© 2026 КОТ 3D ART • Ручная работа с душой</p>
+            <p class="text-xs text-zinc-500 mt-4">Instagram: <a href="https://instagram.com/kot3dart" class="hover:text-white">@kot3dart</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form handling
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const contact = document.getElementById('contact').value;
+            const photo = document.getElementById('photo').value;
+            
+            const message = `Новый заказ!%0AИмя: ${name}%0AКонтакт: ${contact}%0AФото/Описание: ${photo}`;
+            
+            // Open Telegram (replace with your username)
+            window.open(`https://t.me/kot3dart?text=${encodeURIComponent(message)}`, '_blank');
+            
+            alert('Спасибо! Я скоро свяжусь с тобой ❤️');
+            this.reset();
+        });
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
